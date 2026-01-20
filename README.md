@@ -1,3 +1,12 @@
+# 9194 working repository
+
+We clone and work from our own repository to prevent user-error issues in interacting with the original repo. 
+
+Add our README stuff here.
+
+
+<i> Below is the readme of the base repository: </i>
+
 # WPILib Project
 
 [![Gradle](https://github.com/wpilibsuite/allwpilib/actions/workflows/gradle.yml/badge.svg?branch=main)](https://github.com/wpilibsuite/allwpilib/actions/workflows/gradle.yml)
