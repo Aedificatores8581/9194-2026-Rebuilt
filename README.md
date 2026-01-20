@@ -1,6 +1,6 @@
-# 9194 working repository
+# 9194 working RoboRio repository
 
-We clone and work from our own repository to prevent user-error issues in interacting with the original repo. 
+This is our repository for working with the RoboRio, and eventually the KitBot implementation. We clone and work from our own repository to prevent user-error issues in interacting with the original repo. 
 
 Add our README stuff here.
 
